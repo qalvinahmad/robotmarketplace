@@ -6,6 +6,10 @@
 
 > Robot models, prices and owners are invented. Monitoring is simulated, no money moves and no real robot is controlled.
 
+**[Live demo](https://robot-marketplace-rho.vercel.app)**
+
+[Watch the promo video](assets/promo.mp4)
+
 ## Features
 
 - Describe the job and the space, then see which robots fit and why others do not
@@ -28,6 +32,13 @@
 
 React, TypeScript, Vite.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source
 
 The code is in a private repository.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
